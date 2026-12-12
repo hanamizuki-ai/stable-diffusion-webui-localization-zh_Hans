@@ -35,3 +35,11 @@
     - `https://gitcode.net/overbill1683/stable-diffusion-webui-localization-zh_Hans.git`
     - `https://jihulab.com/hunter0725/stable-diffusion-webui-localization-zh_Hans.git`
   - 国际：`https://github.com/hanamizuki-ai/stable-diffusion-webui-localization-zh_Hans.git`
+
+### 在 Forge Neo 中启用或恢复中文界面
+
+如果升级时按 Forge Neo 的提示重建了 `config.json`，原来的语言选择也会丢失。在简体中文系统上，若配置中没有 `localization` 且 Forge 使用原始默认值，本扩展会默认加载 `zh-Hans (Stable)`，不会主动写入配置文件。
+
+要手动指定语言，在 **Settings → User Interface → Localization** 选择 `zh-Hans (Stable)` 或 `zh-Hans (Testing)`，依次点击 **Apply settings** 和 **Reload UI**。要关闭翻译，请选择 `None` 并保存。扩展会保留已保存的语言选择，包括 `None`。
+
+上述两个简体中文选项会在 Forge 中额外加载模型栏和预设编辑器的译文。补充译文与平台同步的语言文件分开存放，同一词条优先使用平台译文。
